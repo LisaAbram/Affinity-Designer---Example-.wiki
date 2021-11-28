@@ -6,7 +6,7 @@ Start by opening Affinity Designer. Click on New Document and adjust the page se
 ### Steps
 # Steps
 
-![Describes How to Purchase a Ticket from the Bus Driver](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/BusTicket.PNG)(https://www.canva.com/design/DAExDCu2L74/0fcJw0KiDowEux0JaF5ZfA/view?utm_content=DAExDCu2L74&utm_campaign=designshare&utm_medium=link&utm_source=shareyourdesignpanel)
+![Describes How to Slice Shapes] (https://github.com/LisaAbram/Pictures/blob/155dca8e46db31954e1794d00ec2314040c1e22c/How%20to%20slice%20shapes.png)
 
 1. Enter the first number.
 2. Choose the Plus (+) button.
