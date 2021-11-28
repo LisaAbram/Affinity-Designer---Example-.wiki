@@ -1,4 +1,3 @@
-# How to warp text in Affinity Designer
 ### Summary
 In this tutorial we will learn how to curve text in Affinity Designer so it can be warped around a circle or placed on a path. For this purpose, we will use Affinity Designer’s Artistic Text Tool. 
 ### Prerequisites
