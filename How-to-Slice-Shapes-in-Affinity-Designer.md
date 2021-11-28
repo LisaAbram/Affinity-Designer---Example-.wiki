@@ -6,8 +6,7 @@ Start by opening Affinity Designer. Click on New Document and adjust the page se
 ### Steps
 # Steps
 
-![Describes How to Slice Shapes] (https://github.com/LisaAbram/Pictures/blob/155dca8e46db31954e1794d00ec2314040c1e22c/How%20to%20slice%20shapes.png)
-
+![Describes How to Slice Shapes] (How to slice shapes.png)
 1. Enter the first number.
 2. Choose the Plus (+) button.
 3. Enter the second number. 
