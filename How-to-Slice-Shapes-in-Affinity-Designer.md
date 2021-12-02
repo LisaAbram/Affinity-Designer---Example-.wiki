@@ -14,7 +14,7 @@ We will begin with a simple rectangular shape. On the left side panel click on t
 Adjust the width of the stroke to see the rectangle better. This can be done one of two ways. At the top of the screen click on the Stroke menu and adjust the width. The second way is to click the Stroke menu on the right side panel.
 The shape needs to be converted to a curve. This will allow us to use the Node Tool. Right click the shape and click Convert to Curves.
 
-![Screenshot - Step 1](https://d36xkr8nfe0iuo.cloudfront.net/posts/post_5b4023dd533477414ad8a14c353ff9f3.jpg)
+![Slice_Shapes_1](https://user-images.githubusercontent.com/93942844/144411692-a1c51e26-17da-4fcf-84fa-936c4f509ea5.jpg)
 
 _Step 2 - Break the nodes apart_
 
