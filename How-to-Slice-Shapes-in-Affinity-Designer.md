@@ -1,10 +1,11 @@
 ### Summary
-In Affinity Designer there is no quick way or tool for slicing up a shape. However, shapes can be split up using nodes. This makes the process of slicing areas far more accurate. In this tutorial you will learn how to slice shapes using the Node Tool.
-Start by opening Affinity Designer. Click on New Document and adjust the page settings if needed then click Create. 
+
+In this tutorial you will learn how to slice shapes using the Node Tool.
+
 ### Prerequisites
---------
+Start by opening Affinity Designer. Click on New Document and adjust the page settings if needed then click Create. 
+
 ### Steps
-# Steps
 
 Step 1 - Draw out a shape and convert to curves
 
@@ -30,13 +31,3 @@ Select one of the triangles and click on the Node Tool. Move your mouse along on
 Repeat steps 2-3 to break nodes apart and close paths. For each area that is sliced a new layer is created. You can edit each new object independently.
 Each shape's stroke, color and size can be edited or you can also put your text in shapes. 
 
-
-### Result
-The result of the calculation is displayed on the screen. 
-### Example
-You want to find out how much is 6+4. To find the result:
-1. Enter the first number (6).
-2. Choose the + button.
-3. Enter the second number (4).
-4. Choose the = button.
-The Calculator shows the result (10). 
