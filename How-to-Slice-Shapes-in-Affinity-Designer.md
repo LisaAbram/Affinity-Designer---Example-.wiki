@@ -6,11 +6,16 @@ Start by opening Affinity Designer. Click on New Document and adjust the page se
 ### Steps
 # Steps
 
-![Describes How to Slice Shapes] (How to slice shapes.png)
-1. Enter the first number.
-2. Choose the Plus (+) button.
-3. Enter the second number. 
-4.  Choose the Equal (=) button.
+!Step 1 - Draw out a shape and convert to curves
+
+We will begin with a simple rectangular shape. On the left side panel click on the Rectangle tool (blue square). On the canvas, click and drag out a rectangle. A new pixel layer is automatically created.
+Adjust the width of the stroke to see the rectangle better. This can be done one of two ways. At the top of the screen click on the Stroke menu and adjust the width. The second way is to click the Stroke menu on the right side panel.
+The shape needs to be converted to a curve. This will allow us to use the Node Tool. Right click the shape and click Convert to Curves.
+
+Step 2 - Break the nodes apart
+
+To split the rectangle we will be breaking the nodes apart. With the rectangle selected, click on the Node Tool on the left side panel.
+Click on the top left corner node, it will highlight in blue. At the top of the screen next to Action click on Break Curve. Repeat this for the bottom right corner.
 ### Result
 The result of the calculation is displayed on the screen. 
 ### Example
