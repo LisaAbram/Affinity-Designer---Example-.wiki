@@ -8,6 +8,8 @@ Start by opening Affinity Designer. Click on New Document and adjust the page se
 
 ### Steps
 
+![How to slice shapes](https://user-images.githubusercontent.com/93942844/144670131-dec9e8ef-d42f-47cd-8fa8-aec83cadea15.png)
+
 _Step 1 - Draw out a shape and convert to curves_
 
 We will begin with a simple rectangular shape. On the left side panel click on the Rectangle tool (blue square). On the canvas, click and drag out a rectangle. A new pixel layer is automatically created.
