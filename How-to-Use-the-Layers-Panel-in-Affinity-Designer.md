@@ -3,8 +3,10 @@ The Layers panel in Affinity Designer is where the multiple components of your d
 You can group them but they remain on individual layers.
 
 ## Requisites
-Open your design in Affinity Designer. Now go to the right hand side of the screen and click on the Layers Panel to open it
+Open your design in Affinity Designer. Now go to the right hand side of the screen and click on the Layers Panel to open it.
+
 ![](https://d36xkr8nfe0iuo.cloudfront.net/posts/post_d869c2978b8ef64701649a47c21b5776.png)
+
 ## Steps
 
 ### Step 1 - Rearrange Layers
