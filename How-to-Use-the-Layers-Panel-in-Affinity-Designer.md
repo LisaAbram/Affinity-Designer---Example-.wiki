@@ -17,5 +17,14 @@ Under the Layers Panel, click on the layer you want to move:
 
 You can click on Move Forward One to move the layer up one. Move Back One shifts the layer down one. Move to Back shifts the layer down to the bottom.
 
+When moving layers, as you move it a blue line appears. This is an indication of where the layer will be placed.
 
+Multiple layers can be shifted at once. Hold Shift and click on the layers to select then click and drag to rearrange the layers.
 
+### Step 2 - Grouping Layers in Affinity Designer
+
+Select all the layers you want grouped. They will be highlighted in blue. Right click over this highlighted area and choose Group.
+
+Under the Layers Panel you will see that the layers have been grouped. This will be shown as an arrow. Click on this arrow to open the grouped layers.
+
+You can ungroup the layers by right clicking the Group layer and selecting Ungroup.
