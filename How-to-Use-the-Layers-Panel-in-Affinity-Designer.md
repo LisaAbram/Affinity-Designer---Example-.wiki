@@ -7,7 +7,7 @@ Open your design in Affinity Designer and go to the right hand side of the scree
 
 ### Steps
 
-#### Step 1 - _Rearrange Layers_
+_Step 1 - _Rearrange Layers_
 
 The order of the layers changes the layout of the design. Shift the layers and decide what goes where.
 
@@ -21,7 +21,8 @@ When moving layers, as you move it a blue line appears. This is an indication of
 
 Multiple layers can be shifted at once. Hold Shift and click on the layers to select then click and drag to rearrange the layers.
 
-### Step 2 - Grouping Layers in Affinity Designer
+
+_Step 2 - Grouping Layers in Affinity Designer_
 
 Select all the layers you want grouped. They will be highlighted in blue. Right click over this highlighted area and choose Group.
 
