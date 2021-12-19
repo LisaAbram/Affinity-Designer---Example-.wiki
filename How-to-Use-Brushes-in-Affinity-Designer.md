@@ -7,17 +7,17 @@ In pixel persona the brush tool is an icon of a paint brush. In designer persona
 
 ### Steps
 
-#### _Step 1 Changing the Brush Settings_
+ _Step 1 Changing the Brush Settings_
 
 Select the Brush Tool and then go to your Brush Studio. Select the brush you wish to use and then select the color you want your brush stroke to be.
 
-#### _Step 2 Settings for Pixel Brushes_
+_Step 2 Settings for Pixel Brushes_
 
 In the settings within Pixel Persona you can change the size of your brush, the hardness, flow and opacity. 
 
 You also have options to go to advanced settings by clicking on more. 
 
-#### _Step 3 Settings For Vector Brushes_
+_Step 3 Settings For Vector Brushes_
 
 With a vector brush you can adjust the size of the stroke after you draw it. Open the stroke panel at the top right and change the size of the stroke.
 
