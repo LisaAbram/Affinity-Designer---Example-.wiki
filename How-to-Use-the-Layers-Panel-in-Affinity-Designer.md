@@ -22,6 +22,7 @@ When moving layers, as you move it a blue line appears. This is an indication of
 Multiple layers can be shifted at once. Hold Shift and click on the layers to select then click and drag to rearrange the layers.
 
 
+
 _Step 2 - Grouping Layers in Affinity Designer_
 
 Select all the layers you want grouped. They will be highlighted in blue. Right click over this highlighted area and choose Group.
