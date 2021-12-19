@@ -7,7 +7,7 @@ Open your design in Affinity Designer and go to the right hand side of the scree
 
 ### Steps
 
-_Step 1 - _Rearrange Layers_
+_Step 1 - Rearrange Layers_
 
 The order of the layers changes the layout of the design. Shift the layers and decide what goes where.
 
