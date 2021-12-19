@@ -7,7 +7,7 @@ In pixel persona the brush tool is an icon of a paint brush. In designer persona
 
 ### Steps
 
-### _Step 1 Changing the Brush Settings_
+## _Step 1 Changing the Brush Settings_
 
 Select the Brush Tool and then go to your Brush Studio. Select the brush you wish to use and then select the color you want your brush stroke to be.
 
